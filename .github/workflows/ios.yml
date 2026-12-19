@@ -163,7 +163,7 @@ jobs:
             -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
             > "$RUNNER_TEMP/export.log" 2>&1 || { tail -120 "$RUNNER_TEMP/export.log"; exit 1; }
           tail -10 "$RUNNER_TEMP/export.log"
-          ls -la "$RUNNER_TEMP/export"
+          ls -la "$RUNNER_TEMP/export" 2>/dev/null || true  # yüklemede klasör oluşmaz
 
       - name: .ipa'yı sakla
         if: ${{ !inputs.upload }}
