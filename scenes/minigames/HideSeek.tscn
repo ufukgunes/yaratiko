@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/minigames/HideSeek.gd" id="1"]
+
+[node name="HideSeek" type="Control"]
+script = ExtResource("1")

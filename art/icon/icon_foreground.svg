@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432">
+  <!-- Android adaptive icon, front layer (108dp = 432 px). The creature of
+       res://icon.svg, scaled so all of it stays inside the 66dp circle every
+       launcher mask keeps (264 px across): it reaches 120 px from the centre. -->
+  <g transform="translate(216 216) scale(2.4) translate(-64.4 -66.4)">
+    <path d="M24 92 C18 60 34 30 64 28 C96 26 112 58 104 92 C100 108 30 110 24 92 Z" fill="#7BD389" stroke="#2E2335" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="50" cy="60" r="13" fill="#fff" stroke="#2E2335" stroke-width="4"/>
+    <circle cx="80" cy="60" r="13" fill="#fff" stroke="#2E2335" stroke-width="4"/>
+    <circle cx="53" cy="62" r="6" fill="#2E2335"/>
+    <circle cx="83" cy="62" r="6" fill="#2E2335"/>
+    <path d="M50 82 Q65 96 80 82" fill="none" stroke="#2E2335" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,172 @@
+# iOS derlemesi ve TestFlight yüklemesi (Mac olmadan, GitHub'ın macOS makinesinde).
+# Elle başlatılır: Actions > iOS > Run workflow (ya da `gh workflow run ios.yml`).
+# Gizli değerler (Settings > Secrets and variables > Actions), hiçbiri depoya yazılmaz:
+#   ASC_KEY_P8      App Store Connect API anahtarının (.p8) içeriği; Admin rolü (bulut imza sertifikası için)
+#   ASC_KEY_ID      anahtar kimliği
+#   ASC_ISSUER_ID   Issuer ID
+#   APPLE_TEAM_ID   Team ID
+# İmza: arşiv otomatik geliştirme imzasıyla alınır, dağıtım imzasını dışa aktarımda Apple'ın bulut sertifikası atar
+# (Godot'un ürettiği projedeki "Apple Distribution" + otomatik imza ikilisi Xcode'da çakışma hatası verir).
+name: iOS
+
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "TestFlight'a yükle (kapalıysa yalnız .ipa üretilir)"
+        type: boolean
+        default: true
+
+jobs:
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 75
+    env:
+      GODOT_VERSION: "4.7.2"
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Xcode seçimi
+        run: |
+          ls -d /Applications/Xcode*.app
+          XC=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$XC" ]; then sudo xcode-select -s "$XC"; fi
+          xcodebuild -version
+
+      - name: Godot önbelleği
+        id: godot
+        uses: actions/cache@v4
+        with:
+          path: ~/godot
+          key: godot-${{ env.GODOT_VERSION }}-macos-ios
+
+      - name: Godot ve iOS şablonunu indir
+        if: steps.godot.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/godot && cd ~/godot
+          base="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable"
+          app="Godot_v${GODOT_VERSION}-stable_macos.universal.zip"
+          tpz="Godot_v${GODOT_VERSION}-stable_export_templates.tpz"
+          curl -fsSLO "$base/SHA512-SUMS.txt"
+          curl -fsSLO "$base/$app"
+          curl -fsSLO "$base/$tpz"
+          grep -E "  ($app|$tpz)\$" SHA512-SUMS.txt | shasum -a 512 -c -
+          unzip -q "$app"
+          unzip -q "$tpz" templates/ios.zip templates/version.txt
+          rm "$app" "$tpz"
+
+      - name: Şablonu yerleştir
+        run: |
+          dest="$HOME/Library/Application Support/Godot/export_templates/${GODOT_VERSION}.stable"
+          mkdir -p "$dest"
+          cp ~/godot/templates/* "$dest/"
+          echo "GODOT=$HOME/godot/Godot.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
+
+      - name: Xcode projesini üret
+        env:
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          BUILD_NUMBER: ${{ github.run_number }}
+        run: |
+          # Team ID ve derleme numarası yalnız bu makinedeki kopyaya yazılır
+          python3 - <<'EOF'
+          import os, re
+          p = "export_presets.cfg"
+          s = open(p, encoding="utf-8").read()
+          head, sep, rest = s.partition('[preset.3.options]\n')
+          assert sep and 'platform="iOS"' in head.rsplit("[preset.3]", 1)[1], "iOS ön ayarı preset.3 değil"
+          extra = 'application/app_store_team_id="%s"\napplication/export_project_only=true\n' % os.environ["TEAM_ID"]
+          rest = re.sub(r'^application/version=".*"$', 'application/version="%s"' % os.environ["BUILD_NUMBER"], rest, count=1, flags=re.M)
+          open(p, "w", encoding="utf-8").write(head + sep + extra + rest)
+          EOF
+          "$GODOT" --headless --path . --import
+          mkdir -p build/ios
+          "$GODOT" --headless --path . --export-release iOS build/ios/Yaratiko.ipa
+          test -f build/ios/Yaratiko.xcodeproj/project.pbxproj
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" -c "Print :CFBundleVersion" build/ios/Yaratiko/Yaratiko-Info.plist || true
+
+      - name: Anahtar ve anahtarlık
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/keys"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_${ASC_KEY_ID}.p8"
+          # Xcode'un açacağı geliştirme sertifikası için kilidi açık, geçici bir anahtarlık
+          KC="$RUNNER_TEMP/build.keychain-db"
+          KC_PW=$(uuidgen)
+          security create-keychain -p "$KC_PW" "$KC"
+          security set-keychain-settings -lut 7200 "$KC"
+          security unlock-keychain -p "$KC_PW" "$KC"
+          security list-keychains -d user -s "$KC" $(security list-keychains -d user | tr -d '"')
+          security default-keychain -s "$KC"
+          echo "KC=$KC" >> "$GITHUB_ENV"
+          echo "KC_PW=$KC_PW" >> "$GITHUB_ENV"
+
+      - name: Arşiv
+        env:
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          cd build/ios
+          xcodebuild archive -project Yaratiko.xcodeproj -scheme Yaratiko -configuration Release \
+            -destination generic/platform=iOS -archivePath "$RUNNER_TEMP/Yaratiko.xcarchive" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_${ASC_KEY_ID}.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            CODE_SIGN_STYLE=Automatic CODE_SIGN_IDENTITY="Apple Development" DEVELOPMENT_TEAM="$TEAM_ID" \
+            PROVISIONING_PROFILE_SPECIFIER= OTHER_CODE_SIGN_FLAGS="--keychain $KC" \
+            > "$RUNNER_TEMP/archive.log" 2>&1 || { grep -nE "error|warning: .*sign" "$RUNNER_TEMP/archive.log" | head -60; tail -80 "$RUNNER_TEMP/archive.log"; exit 1; }
+          tail -5 "$RUNNER_TEMP/archive.log"
+
+      - name: Dışa aktar ve yükle
+        env:
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          DESTINATION: ${{ inputs.upload && 'upload' || 'export' }}
+        run: |
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>${DESTINATION}</string>
+            <key>teamID</key><string>${TEAM_ID}</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>uploadSymbols</key><true/>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict>
+          </plist>
+          EOF
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Yaratiko.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" -exportPath "$RUNNER_TEMP/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_${ASC_KEY_ID}.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            > "$RUNNER_TEMP/export.log" 2>&1 || { tail -120 "$RUNNER_TEMP/export.log"; exit 1; }
+          tail -10 "$RUNNER_TEMP/export.log"
+          ls -la "$RUNNER_TEMP/export"
+
+      - name: .ipa'yı sakla
+        if: ${{ !inputs.upload }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: Yaratiko-ipa
+          path: ${{ runner.temp }}/export/*.ipa
+          retention-days: 7
+
+      - name: Günlükleri sakla
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-logs
+          path: ${{ runner.temp }}/*.log
+          retention-days: 7
+
+      - name: Temizlik
+        if: always()
+        run: |
+          rm -rf "$RUNNER_TEMP/keys"
+          if [ -n "$KC" ]; then security delete-keychain "$KC" || true; fi

@@ -1,0 +1,13 @@
+.godot/
+/android/
+*.tmp
+build/
+# test screenshots; the .gdignore keeps the editor from importing them
+tests/out/*
+!tests/out/.gdignore
+tests/real_drawings/
+# tools/make_promo.ps1 puts a window size here for the length of a recording
+override.cfg
+
+# Python
+__pycache__/

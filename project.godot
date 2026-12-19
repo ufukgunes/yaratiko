@@ -1,0 +1,72 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Yaratiko"
+config/description="Çiz, Canlandır, Büyüt"
+run/main_scene="res://scenes/Main.tscn"
+run/max_fps.mobile=60
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="res://icon.svg"
+boot_splash/bg_color=Color(1, 0.9137255, 0.72156864, 1)
+boot_splash/show_image=false
+
+[audio]
+
+general/text_to_speech=true
+
+[autoload]
+
+SafeArea="*res://addons/idilplay_core/SafeArea.gd"
+Settings="*res://scripts/autoload/Settings.gd"
+GameData="*res://scripts/autoload/GameData.gd"
+SaveManager="*res://scripts/autoload/SaveManager.gd"
+Journal="*res://scripts/autoload/Journal.gd"
+Nest="*res://scripts/autoload/Nest.gd"
+Speech="*res://scripts/autoload/Speech.gd"
+Store="*res://addons/idilplay_core/Store.gd"
+Music="*res://scripts/autoload/Music.gd"
+Sfx="*res://scripts/autoload/Sfx.gd"
+BackKey="*res://scripts/autoload/BackKey.gd"
+Perf="*res://scripts/autoload/Perf.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/GodotGooglePlayBilling/plugin.cfg", "res://addons/YaratikoShare/plugin.cfg")
+
+[debug]
+
+gdscript/warnings/integer_division=0
+gdscript/warnings/narrowing_conversion=0
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[importer_defaults]
+
+texture={
+"mipmaps/generate": true
+}
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.98, 0.95, 0.88, 1)

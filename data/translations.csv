@@ -1,0 +1,583 @@
+key,tr,en
+SKEL_BLOB,Zıpzıp,Bouncy
+SKEL_BIPED,İki Ayaklı,Two Legs
+SKEL_QUAD,Dört Ayaklı,Four Legs
+SKEL_FLYER,Uçan,Flyer
+PART_body,Gövde,Body
+PART_head,Kafa,Head
+PART_leg,Bacak,Leg
+PART_arm,Kol,Arm
+PART_tail,Kuyruk,Tail
+PART_wing,Kanat,Wing
+PIT_PICK_SKELETON,Nasıl bir yaratık çizelim?,What kind of creature shall we draw?
+PIT_LETS_DRAW,Hadi bir yaratık çizelim!,Let's draw a creature!
+PIT_INTRO_DRAW,Bak! Bir çizim canlandı! Hadi şimdi sen kendi yaratığını çiz!,Look! A drawing came alive! Now draw your own creature!
+PIT_DRAW_body,Önce gövdesini çiz!,First draw its body!
+PIT_DRAW_body_blob,Yaratığını çiz! İstediğin gibi!,Draw your creature! Any way you like!
+PIT_DRAW_head,Şimdi kafasını çiz!,Now draw its head!
+PIT_DRAW_leg,Bir bacak çiz. Diğerlerini ben kopyalarım!,Draw one leg. I'll copy the others!
+PIT_DRAW_arm,Bir kol çiz. Diğerini ben kopyalarım!,Draw one arm. I'll copy the other!
+PIT_DRAW_tail,Bir kuyruk çiz!,Draw a tail!
+PIT_DRAW_wing,Bir kanat çiz!,Draw a wing!
+PIT_PICK_FACE,Gözlerini ve ağzını seç!,Pick its eyes and mouth!
+PIT_PICK_MOUTH,Şimdi ağzını seç!,Now pick its mouth!
+PIT_PICK_EYES,Hangi gözler olsun? Birini seç!,Which eyes shall it have? Pick one!
+PIT_FIRST_FACE_DONE,Çok güzel! Şimdi yeşil düğmeye bas!,Lovely! Now tap the green button!
+PIT_BIRTH,Abrakadabra... Canlan!,Abracadabra... Come alive!
+PIT_NAME,Hadi adını zarla bulalım!,Let's roll a name!
+PIT_HELLO,Merhaba! Ben Profesör Pıtpıt!,Hi! I'm Professor Pitpit!
+PIT_WOW,Vay! Harika olmuş!,Wow! That's amazing!
+PIT_HUNGRY,Bence acıktı!,I think it's hungry!
+PIT_FILL_LEAK,Bu şekil açık. Önce kapatalım mı?,This shape is open. Shall we close it first?
+PIT_TOO_SMALL,Biraz daha büyük çizelim mi?,Shall we draw it a bit bigger?
+PIT_DRAW_RESUME,Çizimin seni bekledi! Hadi devam!,Your drawing waited! Let's keep going!
+PIT_SKIPPED,Çizmedin mi? Ben bir tane ekledim!,Didn't draw it? I added one for you!
+PIT_NEW_CREATURE,Yeni bir yaratık çizmeye ne dersin?,How about drawing a new creature?
+PIT_EMPTY_HOME,Yuvan boş! Hadi ilk yaratığını çiz!,Your nest is empty! Let's draw your first creature!
+PIT_TAP_CREATURE,Yaratığına dokun!,Tap your creature!
+PIT_ASLEEP,Şşş! Uyuyorlar. Dokun da uyansınlar!,Shh! They're asleep. Tap them to wake them up!
+PIT_ASLEEP_ONE,Şşş! Uyuyor. Dokun da uyansın!,Shh! It's asleep. Tap it to wake it up!
+PIT_WELCOME_BACK,Seni görünce çok sevindiler!,They're so happy to see you!
+PIT_WELCOME_BACK_ONE,Seni görünce çok sevindi!,It's so happy to see you!
+BTN_DONE,Bitti,Done
+apple,Elma,Apple
+banana,Muz,Banana
+carrot,Havuç,Carrot
+strawberry,Çilek,Strawberry
+cheese,Peynir,Cheese
+pear,Armut,Pear
+watermelon,Karpuz,Watermelon
+tangerine,Mandalina,Tangerine
+tomato,Domates,Tomato
+cucumber,Salatalık,Cucumber
+broccoli,Brokoli,Broccoli
+bread,Ekmek,Bread
+egg,Yumurta,Egg
+peach,Şeftali,Peach
+pineapple,Ananas,Pineapple
+head,Kafa,Head
+body,Gövde,Body
+leg,Bacak,Leg
+arm,Kol,Arm
+tail,Kuyruk,Tail
+wing,Kanat,Wing
+bubble,Köpük,Bubble
+balloon,Balon,Balloon
+red,Kırmızı,Red
+blue,Mavi,Blue
+yellow,Sarı,Yellow
+green,Yeşil,Green
+one,Bir,One
+two,İki,Two
+three,Üç,Three
+four,Dört,Four
+five,Beş,Five
+sleep,Uyku,Sleep
+PIT_GREW,Vay! Büyüdü!,Wow! It grew!
+PIT_GREW_FLIP,Vay! Büyüdü! Takla atmayı öğrendi!,Wow! It grew! It learned to do a flip!
+PIT_GREW_FLY,Vay! Büyüdü! Artık uçabiliyor!,Wow! It grew! Now it can fly!
+PIT_WASH,Sabunla yıka!,Scrub with the soap!
+PIT_SLEEPY,Uykusu gelmiş galiba.,Looks a bit sleepy.
+PIT_GOODNIGHT,İyi geceler!,Good night!
+PIT_BALLOON_TARGET,%s balonları yakala!,Catch the %s balloons!
+PIT_BALLOON_DONE,Süper! Hepsini yakaladın!,Super! You caught them all!
+PARENT_GATE_Q,Ebeveyn kontrolü: %s artı %s kaç eder?,Parents only: what is %s plus %s?
+NUM_3,üç,three
+NUM_4,dört,four
+NUM_5,beş,five
+NUM_6,altı,six
+NUM_7,yedi,seven
+NUM_8,sekiz,eight
+NUM_9,dokuz,nine
+PARENT_TITLE,Ebeveyn Alanı,Parent Zone
+PARENT_STATS,%s · toplam %s öğrenildi,%s · %s learned in total
+PARENT_LANGUAGE,Dil modu,Language mode
+PARENT_SOUND,Ses,Sound
+PARENT_NO_VOICE,Bu cihazda %s metin okuma sesi yok: Pıtpıt ve kelimeler sessiz kalıyor.,This device has no %s text-to-speech voice: Pitpit and the words stay silent.
+PARENT_NO_VOICE_ANDROID,Ayarlar'da “Metin okuma çıkışı”nı arayın › tercih edilen motorun ayarları › Ses verilerini yükle.,Search Settings for “Text-to-speech output” › preferred engine settings › Install voice data.
+PARENT_NO_VOICE_IOS,Ayarlar › Erişilebilirlik › Seslendirilen İçerik › Sesler: dili ekleyin.,Settings › Accessibility › Spoken Content › Voices: add the language.
+PARENT_NO_VOICE_WINDOWS,Ayarlar › Saat ve dil › Konuşma › Ses ekle.,Settings › Time & language › Speech › Add voices.
+PARENT_CREATURES,Yaratıklar,Creatures
+COUNT_CREATURES,%d yaratık,%d creatures
+COUNT_CREATURES_ONE,%d yaratık,%d creature
+COUNT_WORDS,%d kelime,%d words
+COUNT_WORDS_ONE,%d kelime,%d word
+COUNT_NEW_CREATURES,%d yeni yaratık,%d new creatures
+COUNT_NEW_CREATURES_ONE,%d yeni yaratık,%d new creature
+COUNT_NEW_WORDS,%d yeni kelime,%d new words
+COUNT_NEW_WORDS_ONE,%d yeni kelime,%d new word
+behind,Arkasında,Behind
+in,İçinde,In
+under,Altında,Under
+PIT_HIDE_SEEK,Saklandı! Nerede acaba?,It's hiding! Where can it be?
+PIT_FOUND,Buldun!,You found it!
+star_cookie,Yıldız kurabiyesi,Star cookie
+moon_cheese,Ay peyniri,Moon cheese
+comet_candy,Kuyruklu yıldız şekeri,Comet candy
+planet_pie,Gezegen turtası,Planet pie
+space_milk,Uzay sütü,Space milk
+moon_croissant,Ay çöreği,Moon croissant
+space_lunchbox,Uzay beslenmesi,Space lunchbox
+alien_jelly,Uzaylı jölesi,Alien jelly
+space_noodles,Uzay eriştesi,Space noodles
+meteor_cracker,Meteor krakeri,Meteor cracker
+star,Yıldız,Star
+moon,Ay,Moon
+planet,Gezegen,Planet
+rocket,Roket,Rocket
+astronaut,Astronot,Astronaut
+alien,Uzaylı,Alien
+robot,Robot,Robot
+ufo,Uçan daire,Flying saucer
+satellite,Uydu,Satellite
+telescope,Teleskop,Telescope
+comet,Kuyruklu yıldız,Comet
+galaxy,Galaksi,Galaxy
+shooting_star,Kayan yıldız,Shooting star
+magnet,Mıknatıs,Magnet
+battery,Pil,Battery
+light_bulb,Ampul,Light bulb
+gear,Dişli,Gear
+satellite_dish,Çanak anten,Satellite dish
+flashlight,El feneri,Flashlight
+compass,Pusula,Compass
+dark,Karanlık,Dark
+computer,Bilgisayar,Computer
+parachute,Paraşüt,Parachute
+flag,Bayrak,Flag
+camera,Fotoğraf makinesi,Camera
+radio,Radyo,Radio
+night,Gece,Night
+headphones,Kulaklık,Headphones
+up,Yukarı,Up
+earth,Dünya,Earth
+microscope,Mikroskop,Microscope
+robot_arm,Robot kol,Robot arm
+HAB_meadow,Çayır,Meadow
+HAB_space,Uzay,Space
+HAB_ocean,Okyanus,Ocean
+HAB_dino,Dino Vadisi,Dino Valley
+HAB_ice,Buz Diyarı,Ice Land
+HAB_candy,Şeker Kasabası,Candy Town
+HAB_lava,Ateş Dağı,Fire Mountain
+PIT_WORLDS,Hangi dünyaya gidelim?,Which world shall we visit?
+PIT_CURIOUS,%s bu dünyayı çok merak ediyor! Bir büyüğüne göstermek ister misin?,%s is so curious about this world! Want to show a grown-up?
+PIT_COMING_SOON,Bu dünya daha yapılıyor. Yakında!,This world is still being built. Coming soon!
+PIT_WELCOME_SPACE,Uzaya hoş geldin! Burada çok yükseğe zıplanır!,Welcome to space! You can jump so high here!
+PIT_TRIAL,Uzaydan bir hediye: yıldız kurabiyesi!,A gift from space: a star cookie!
+STORE_TITLE,%s paketi,%s pack
+STORE_CONTENTS,"İçinde: yeni dünya, %d yeni yiyecek, %s, %d yeni kelime (TR + EN). Tek seferlik satın alma, reklam yok, abonelik yok.","Includes: a new world, %d new foods, %s, %d new words (TR + EN). One-time purchase, no ads, no subscription."
+STORE_BUY,%s paketini al · %s,Get %s · %s
+STORE_BUY_ALL,Yaratiko Evreni (tüm dünyalar + gelecektekiler) · %s,Yaratiko Universe (all worlds + future ones) · %s
+STORE_RESTORE,Satın alımları geri yükle,Restore purchases
+STORE_OWNED,Satın alındı ✓,Owned ✓
+STORE_RESTORE_NONE,Geri yüklenecek bir satın alma bulunamadı.,No purchase to restore was found.
+STORE_FAILED,Satın alma tamamlanmadı.,The purchase did not go through.
+STORE_FAILED_IOS,Satın alma tamamlanmadı. İnternet bağlantısını ve Ekran Süresi ayarını kontrol edin.,The purchase did not go through. Check the internet connection and the Screen Time settings.
+STORE_OFFLINE,Mağazaya ulaşılamadı. İnternet bağlantısını kontrol edip tekrar deneyin.,Couldn't reach the store. Check the internet connection and try again.
+STORE_UNAVAILABLE,Bu sürümde satın alma yapılamıyor.,Purchases are not available in this version.
+"STORE_PENDING","Ödeme onay bekliyor; onaylanınca paket kendiliğinden açılır.","The payment is waiting for approval; the pack opens by itself once it is approved."
+STORE_WORDS,Öğreneceği kelimeler:,Words it teaches:
+CARD_TITLE,YARATIKO KİMLİK KARTI,YARATIKO ID CARD
+CARD_BORN,Çizildiği gün,Drawn on
+CARD_FAV,En sevdiği yemek,Favourite food
+CARD_STAGE,Evre,Stage
+CARD_WORDS,Bildiği kelimeler,Words it knows
+CARD_COLOR_ME,Boya beni: %s!,Colour me in: %s!
+EXPORT_SAVED,Kaydedildi: %s,Saved: %s
+EXPORT_CARD,Kimlik kartı,ID card
+EXPORT_COLORING,Boyama sayfası,Colouring page
+EXPORT_PICTURE,Yaratık resmi (saydam PNG),Creature picture (transparent PNG)
+EXPORT_ACTIVITY,Etkinlik sayfası,Activity sheet
+"EXPORT_ACTIVITY_INFO","Sınıf ya da evde yazdırmak için ""Kendi yaratığını çiz"" sayfası (A4, PDF)","A printable ""Draw your own creature"" sheet for class or home (A4, PDF)"
+PARENT_REPORT,"Son 7 gün: %s · %s · %d dk oyun · En sevilen oyun: %s","Last 7 days: %s · %s · %d min played · Favourite game: %s"
+PIT_ID_CARD,Kocaman oldu! İşte kimlik kartı!,All grown up! Here is its ID card!
+CARD_PRINT_HINT,"Büyükler bu kartı Ebeveyn Alanı'ndan kaydedip yazdırabilir.","Grown-ups can save and print this card in the Parent Zone."
+PARENT_REPORT_TOP,Son 7 günde %s %s öğrendi. Onunla birlikte çocuğunuz da!,In the last 7 days %s learned %s. And so did your child!
+PARENT_TIMER,Süre hatırlatıcı (yaratıklar uyumaya gider),Time reminder (creatures go to sleep)
+PARENT_TIMER_OFF,Kapalı,Off
+PARENT_TIMER_MIN,%d dk,%d min
+PARENT_TIMER_NOTE,"Süre dolunca yaratıklar yarına kadar (ya da siz kilidi açana kadar) uyur, uygulamayı kapatıp açmak onları uyandırmaz. Yarım saatlik bir aradan sonra süre baştan başlar.","When time is up, the creatures sleep until tomorrow (or until you unlock), and closing and reopening the app does not wake them. After a half-hour break, the time starts over."
+PARENT_PROMISE,"Sayaç, bekleme ve ceza yok: uygulama kapalıyken zaman durur, ihtiyaçlar yalnızca oynarken ve yavaşça azalır, aç kalan bir yaratık sadece karnını guruldatır, uzun süre gelinmezse yaratıklar yalnızca uyur ve çocuk gelince sevinir. Reklam yok, hiçbir veri bu cihazdan çıkmaz.","No timers, no waiting, no punishment: time stands still while the app is closed, needs drop only slowly and only while playing, a hungry creature just rumbles its tummy, and after a long time away the creatures have only been asleep and are glad when the child is back. No ads, and no data ever leaves this device."
+PIT_BEDTIME,Yaratıklar çok yoruldu. Uyku vakti! Yarın görüşürüz!,The creatures are very tired. Bedtime! See you tomorrow!
+GAME_balloons,Balon Yakala,Balloon Catch
+GAME_hide,Saklambaç,Hide and Seek
+GAME_none,—,—
+seaweed,Deniz yosunu,Seaweed
+pearl_berry,İnci üzümü,Pearl berry
+coral_cake,Mercan pastası,Coral cake
+sea_grape,Deniz üzümü,Sea grape
+shell_cookie,Deniz kabuğu kurabiyesi,Shell cookie
+sushi,Suşi,Sushi
+fish_cake,Balık köftesi,Fish cake
+rice_ball,Pirinç topu,Rice ball
+shrimp,Karides,Shrimp
+kelp_noodles,Yosun makarnası,Kelp pasta
+fish,Balık,Fish
+octopus,Ahtapot,Octopus
+whale,Balina,Whale
+crab,Yengeç,Crab
+turtle,Kaplumbağa,Turtle
+dolphin,Yunus,Dolphin
+seal,Fok,Seal
+jellyfish,Denizanası,Jellyfish
+squid,Kalamar,Squid
+lobster,Istakoz,Lobster
+tropical_fish,Tropik balık,Tropical fish
+blowfish,Balon balığı,Pufferfish
+coral,Mercan,Coral
+wave,Dalga,Wave
+sailboat,Yelkenli,Sailboat
+anchor,Çapa,Anchor
+island,Ada,Island
+beach,Plaj,Beach
+diving_mask,Dalış maskesi,Diving mask
+otter,Su samuru,Otter
+ship,Gemi,Ship
+fishing_rod,Olta,Fishing rod
+treasure,Hazine,Treasure
+mermaid,Deniz kızı,Mermaid
+swim,Yüzmek,Swim
+water,Su,Water
+sunglasses,Güneş gözlüğü,Sunglasses
+lifebuoy,Can simidi,Lifebuoy
+flamingo,Flamingo,Flamingo
+map,Harita,Map
+surf,Sörf,Surfing
+canoe,Kano,Canoe
+FEAT_space,düşük yer çekimi (çok yükseğe zıplama),low gravity (super high jumps)
+FEAT_ocean,"suyun altında süzülme, kabarcıklar ve balıklar","floating underwater, bubbles and fish"
+PIT_WELCOME_OCEAN,Okyanusa hoş geldin! Burada yavaşça süzülürüz!,Welcome to the ocean! Here we float gently!
+dance,Dans,Dance
+music,Müzik,Music
+cat,Kedi,Cat
+dog,Köpek,Dog
+rabbit,Tavşan,Rabbit
+bird,Kuş,Bird
+duck,Ördek,Duck
+frog,Kurbağa,Frog
+cow,İnek,Cow
+horse,At,Horse
+sheep,Koyun,Sheep
+chicken,Tavuk,Chicken
+bee,Arı,Bee
+ladybug,Uğur böceği,Ladybug
+snail,Salyangoz,Snail
+butterfly,Kelebek,Butterfly
+ant,Karınca,Ant
+flower,Çiçek,Flower
+tree,Ağaç,Tree
+sun,Güneş,Sun
+cloud,Bulut,Cloud
+rain,Yağmur,Rain
+rainbow,Gökkuşağı,Rainbow
+mushroom,Mantar,Mushroom
+leaf,Yaprak,Leaf
+sprout,Filiz,Sprout
+ball,Top,Ball
+kite,Uçurtma,Kite
+house,Ev,House
+car,Araba,Car
+bicycle,Bisiklet,Bicycle
+hat,Şapka,Hat
+shoe,Ayakkabı,Shoe
+sock,Çorap,Sock
+umbrella,Şemsiye,Umbrella
+drum,Davul,Drum
+guitar,Gitar,Guitar
+bell,Zil,Bell
+house_key,Anahtar,Key
+clock,Saat,Clock
+glasses,Gözlük,Glasses
+train,Tren,Train
+airplane,Uçak,Airplane
+bus,Otobüs,Bus
+hand,El,Hand
+foot,Ayak,Foot
+eye,Göz,Eye
+ear,Kulak,Ear
+nose,Burun,Nose
+tooth,Diş,Tooth
+GAME_shadow,Gölge Eşle,Shadow Match
+GAME_dance,Dans Partisi,Dance Party
+PIT_SHADOW,Bu gölge kimin? Doğru resme dokun!,Whose shadow is this? Tap the right picture!
+PIT_DANCE,Davula ritimle dokun! Birlikte dans edelim!,Tap the drum to the beat! Let's dance!
+leaf_salad,Yaprak salatası,Leaf salad
+dino_egg,Dino yumurtası,Dino egg
+giant_berry,Dev kiraz,Giant cherry
+coconut,Hindistan cevizi,Coconut
+corn,Mısır,Corn
+giant_drumstick,Dev but,Giant drumstick
+fern_wrap,Eğrelti dürümü,Fern wrap
+chestnut,Kestane,Chestnut
+swamp_melon,Bataklık kavunu,Swamp melon
+sweet_potato,Tatlı patates,Sweet potato
+dinosaur,Dinozor,Dinosaur
+footprint,Ayak izi,Footprint
+bone,Kemik,Bone
+palm_tree,Palmiye,Palm tree
+rock,Kaya,Rock
+FEAT_dino,"dev ayak izleri, gümbür gümbür zıplamalar","giant footprints, stompy jumps"
+PIT_WELCOME_DINO,Dino Vadisi'ne hoş geldin! Gümbür gümbür zıpla!,Welcome to Dino Valley! Stomp stomp!
+PIT_DECOR,Yuvanı süsle! Bir oyuncağa dokun.,Decorate your nest! Tap a toy.
+PIT_NEED_STARS,%d yıldız lazım! Oyun oynayıp yıldız kazanalım.,You need %d stars! Let's play and win some.
+PIT_NEED_STARS_ONE,%d yıldız lazım! Oyun oynayıp yıldız kazanalım.,You need %d star! Let's play and win some.
+PIT_STICKER,Seç ve tuvale dokun!,Pick one and tap the canvas!
+ice_cream,Dondurma,Ice cream
+hot_cocoa,Sıcak kakao,Hot cocoa
+snow_cone,Kar şekeri,Snow cone
+fish_stick,Balık çubuğu,Fish stick
+gingerbread,Zencefilli kurabiye,Gingerbread
+sundae,Dondurma kupası,Sundae
+warm_tea,Sıcak çay,Warm tea
+warm_soup,Sıcak çorba,Warm soup
+warm_milk,Ilık süt,Warm milk
+rice_pudding,Sütlaç,Rice pudding
+snow,Kar,Snow
+snowman,Kardan adam,Snowman
+penguin,Penguen,Penguin
+cold,Soğuk,Cold
+mitten,Eldiven,Mitten
+polar_bear,Kutup ayısı,Polar bear
+ice_cube,Buz,Ice
+snowflake,Kar tanesi,Snowflake
+skis,Kayak,Skis
+sled,Kızak,Sled
+ice_skate,Paten,Ice skate
+scarf,Atkı,Scarf
+coat,Mont,Coat
+boot,Bot,Boot
+snowy_mountain,Karlı dağ,Snowy mountain
+wolf,Kurt,Wolf
+deer,Geyik,Deer
+owl,Baykuş,Owl
+candle,Mum,Candle
+thermometer,Termometre,Thermometer
+wind,Rüzgâr,Wind
+snowboard,Snowboard,Snowboard
+hedgehog,Kirpi,Hedgehog
+squirrel,Sincap,Squirrel
+fog,Sis,Fog
+goat,Keçi,Goat
+hockey,Hokey,Hockey
+fox,Tilki,Fox
+pine_tree,Çam ağacı,Pine tree
+yarn,Yün,Yarn
+curling_stone,Körling taşı,Curling stone
+cable_car,Teleferik,Cable car
+FEAT_ice,"kar yağışı, kaygan buz, kardan adam","falling snow, slippery ice, a snowman"
+PIT_WELCOME_ICE,Buz Diyarı'na hoş geldin! Brrr! Kaymaya dikkat!,Welcome to Ice Land! Brrr! It's slippery!
+cupcake,Kek,Cupcake
+donut,Simit tatlısı,Donut
+lollipop,Lolipop,Lollipop
+chocolate,Çikolata,Chocolate
+honey,Bal,Honey
+sour_apple,Ekşi elma,Sour apple
+milkshake,Milkshake,Milkshake
+candied_peanuts,Şekerli fıstık,Candied peanuts
+fruit_skewer,Meyve şiş,Fruit skewer
+syrup_pancake,Şuruplu krep,Syrup pancakes
+sweet,Tatlı,Sweet
+healthy,Sağlıklı,Healthy
+sour,Ekşi,Sour
+pink,Pembe,Pink
+purple,Mor,Purple
+orange,Turuncu,Orange
+chili,Acı biber,Chili
+pizza,Pizza,Pizza
+popcorn,Patlamış mısır,Popcorn
+baked_potato,Fırın patates,Baked potato
+toasted_marshmallow,Kızarmış lokum,Toasted marshmallow
+hot_dog,Sosisli,Hot dog
+burger,Hamburger,Burger
+fries,Patates kızartması,Fries
+stew,Güveç,Stew
+taco,Tako,Taco
+fire,Ateş,Fire
+hot,Sıcak,Hot
+volcano,Yanardağ,Volcano
+smoke,Duman,Smoke
+dragon,Ejderha,Dragon
+lightning,Şimşek,Lightning
+storm,Fırtına,Storm
+desert,Çöl,Desert
+camel,Deve,Camel
+cactus,Kaktüs,Cactus
+scorpion,Akrep,Scorpion
+fire_truck,İtfaiye aracı,Fire truck
+firefighter,İtfaiyeci,Firefighter
+fire_extinguisher,Yangın tüpü,Fire extinguisher
+fireworks,Havai fişek,Fireworks
+hot_spring,Kaplıca,Hot spring
+lantern,Fener,Lantern
+phoenix,Anka kuşu,Phoenix
+explosion,Patlama,Boom
+tornado,Hortum,Tornado
+hammer,Çekiç,Hammer
+pickaxe,Kazma,Pickaxe
+gold,Altın,Gold
+sunrise,Gün doğumu,Sunrise
+bricks,Tuğla,Bricks
+trophy,Kupa,Trophy
+crystal_ball,Kristal küre,Crystal ball
+rescue_helmet,Kurtarma kaskı,Rescue helmet
+ladder,Merdiven,Ladder
+helicopter,Helikopter,Helicopter
+siren,Siren,Siren
+bucket,Kova,Bucket
+FEAT_candy,"zıp zıp jöle zemin, lolipop ağaçları, çikolata nehri","bouncy jelly ground, lollipop trees, a chocolate river"
+FEAT_lava,"parlayan lav, fokurdayan yanardağ, sıcak-soğuk kelimeleri","glowing lava, a bubbling volcano, hot and cold words"
+STORE_LEARNS,Neler öğrenir: %s,What your child learns: %s
+LEARN_space,"saymayı (yakaladığı yıldızları birden beşe kadar sesli sayar), nereye zıplayacağını planlamayı, uzay kelimelerini","counting (stars caught, one to five, out loud), planning where to jump, space words"
+LEARN_ocean,"yer bildiren kelimeleri (arkasında, içinde, altında), deniz canlılarının adlarını, dikkatle bakmayı","place words (behind, in, under), the names of sea animals, looking carefully"
+LEARN_dino,"büyük ve küçüğü (dev ayak izlerini izler), dinozor, vahşi hayvan ve doğa kelimelerini","big and small (it follows the giant footprints), dinosaur, wild animal and nature words"
+LEARN_ice,"doğru anda zıplamayı (kartopunun üstünden), büyük, orta ve küçüğü (kardan adam), kış kelimelerini","timing (jumping over a snowball), big, medium and small (a snowman), winter words"
+LEARN_candy,"renkleri (istenen renkte pasta katı seçer), tatlı ve ekşiyi, parti kelimelerini","colours (it picks the cake layer of the colour asked for), sweet and sour, party words"
+LEARN_lava,"sıcak ve soğuğu (lav nehrini soğuk buz bloklarıyla geçer), yanardağ ve ateş kelimelerini","hot and cold (it crosses the lava river on the cold ice blocks), volcano and fire words"
+PIT_WELCOME_CANDY,Şeker Kasabası'na hoş geldin! Her yer tatlı!,Welcome to Candy Town! Everything is sweet!
+PIT_WELCOME_LAVA,Ateş Dağı'na hoş geldin! Ooo çok sıcak!,Welcome to Fire Mountain! Ooh it's hot!
+BRUSH_glitter,Parıltılı fırça,Glitter brush
+BRUSH_fur,Tüylü fırça,Fur brush
+BRUSH_neon,Neon fırça,Neon brush
+BRUSH_scales,Pullu fırça,Scales brush
+BRUSH_stars,Yıldızlı fırça,Star brush
+BRUSH_bubbles,Kabarcıklı fırça,Bubble brush
+BRUSH_stripes,Çizgili şeker fırçası,Candy stripe brush
+BRUSH_craters,Kraterli fırça,Crater brush
+BRUSH_waves,Dalgalı fırça,Wave brush
+BRUSH_spikes,Dikenli fırça,Spiky brush
+BRUSH_aurora,Kutup ışığı fırçası,Aurora brush
+BRUSH_sprinkles,Şeker serpintisi fırçası,Sprinkles brush
+BRUSH_magma,Magma fırçası,Magma brush
+STORE_BRUSH,+ Özel fırçalar: %s,+ Special brushes: %s
+GAME_starjump,Yıldız Zıplatma,Star Jump
+PIT_STARJUMP,Nereye dokunursan oraya zıplar! Yıldızları topla!,Tap where to jump! Catch the stars!
+cake,Pasta,Cake
+unicorn,Tek boynuzlu at,Unicorn
+castle,Şato,Castle
+crown,Taç,Crown
+carousel,Atlıkarınca,Carousel
+ferris_wheel,Dönme dolap,Ferris wheel
+roller_coaster,Hız treni,Roller coaster
+circus,Sirk,Circus
+magic_wand,Sihirli değnek,Magic wand
+ribbon,Kurdele,Ribbon
+heart,Kalp,Heart
+teapot,Çaydanlık,Teapot
+spoon,Kaşık,Spoon
+tulip,Lale,Tulip
+rose,Gül,Rose
+sunflower,Ayçiçeği,Sunflower
+confetti,Konfeti,Confetti
+gift,Hediye,Gift
+nesting_doll,Matruşka,Nesting doll
+yoyo,Yoyo,Yo-yo
+puzzle,Yapboz,Puzzle
+pinata,Pinyata,Piñata
+party,Parti,Party
+teddy_bear,Oyuncak ayı,Teddy bear
+fairy,Peri,Fairy
+palette,Boya paleti,Paint palette
+crayon,Pastel boya,Crayon
+GAME_cake,Pasta Yapma,Cake Maker
+PIT_CAKE_LAYER,%s kat ekleyelim!,Let's add the %s layer!
+PIT_CAKE_DONE,Pasta hazır! Afiyet olsun!,The cake is ready! Enjoy!
+GAME_sea_hide,Su Altı Saklambaç,Underwater Hide and Seek
+GAME_lava,Lav Zıplama,Lava Jump
+PIT_LAVA,Soğuk buz taşlarına zıpla! Sıcak taşlara değil!,Hop onto the cold ice blocks! Not the hot rocks!
+PIT_LAVA_HOT,Ooo sıcak! Soğuk olanı bul!,Ooh hot! Find the cold one!
+big,Büyük,Big
+small,Küçük,Small
+t_rex,Tiranozor,T. rex
+crocodile,Timsah,Crocodile
+lizard,Kertenkele,Lizard
+snake,Yılan,Snake
+mammoth,Mamut,Mammoth
+rhino,Gergedan,Rhino
+hippo,Su aygırı,Hippo
+giraffe,Zürafa,Giraffe
+zebra,Zebra,Zebra
+gorilla,Goril,Gorilla
+feather,Tüy,Feather
+nest,Kuş yuvası,Nest
+mountain,Dağ,Mountain
+magnifier,Büyüteç,Magnifying glass
+log,Kütük,Log
+spider,Örümcek,Spider
+sloth,Tembel hayvan,Sloth
+kangaroo,Kanguru,Kangaroo
+parrot,Papağan,Parrot
+tiger,Kaplan,Tiger
+lion,Aslan,Lion
+leopard,Leopar,Leopard
+backpack,Sırt çantası,Backpack
+bat,Yarasa,Bat
+hourglass,Kum saati,Hourglass
+GAME_tracks,Dev Ayak İzi,Giant Footprints
+PIT_TRACKS,Büyük ayak izlerini takip et! Nereye gidiyor?,Follow the big footprints! Where do they go?
+PIT_TRACKS_SMALL,Bu küçük! Büyük olanı bul!,That one is small! Find the big one!
+GAME_snow,Kartopu Kaydırağı,Snowball Slide
+PIT_SNOW,Kartopu geliyor! Dokun ve üstünden zıpla!,A snowball is coming! Tap to jump over it!
+PIT_SNOW_AGAIN,Hop! Bir daha deneyelim!,Oops! Let's try again!
+SKEL_SWIMMER,Yüzen,Swimmer
+PART_fin,Yüzgeç,Fin
+PIT_DRAW_fin,Bir yüzgeç çiz! Sırtına ve yanına takacağız.,Draw a fin! It goes on the back and the side.
+fin,Yüzgeç,Fin
+STORE_SKELETON,+ Yeni iskelet: %s,+ New skeleton: %s
+PARENT_RESTORED,Satın alımlar geri yüklendi.,Purchases restored.
+EXPORT_FAILED,Kaydedilemedi. Cihazda yer olduğundan emin olup tekrar deneyin.,"Could not save it. Make sure the device has room, then try again."
+PARENT_RESET,İlerlemeyi sıfırla,Reset progress
+PARENT_RESET_CONFIRM,Emin misiniz? Tekrar dokunun,Sure? Tap again
+PARENT_RESET_INFO,"Tüm yaratıklar, kelimeler, yıldızlar ve süslemeler silinir. Satın alımlar ve ayarlar kalır.","All creatures, words, stars and decorations are deleted. Purchases and settings are kept."
+PARENT_RESET_INFO_CHILD,"Yalnızca bu çocuğun (%s) yaratıkları, kelimeleri, yıldızları ve süslemeleri silinir. Diğer çocukların ilerlemesi, satın alımlar ve ayarlar kalır.","Only this child's (%s) creatures, words, stars and decorations are deleted. The other children's progress, purchases and settings are kept."
+PIT_DRAW_ANOTHER,Afiyet olsun! Ona bir arkadaş çizelim mi?,Yummy! Shall we draw it a friend?
+PIT_FAMILY_PICK,Hangi iki yaratık arkadaş olsun? İkisine dokun!,Which two creatures are friends? Tap two!
+PIT_FAMILY_NEED2,Önce bir yaratık daha çizelim!,Let's draw one more creature first!
+PIT_FAMILY_NIGHT,Şşş… herkes uyuyor.,Shh… everyone is asleep.
+PIT_EGG_TAP,Bir yumurta! Dokun dokun!,An egg! Tap tap!
+PIT_BABY,Yaşasın! Bebek %s geldi!,Hooray! Baby %s is here!
+PIT_TENT,%s çadırda dinleniyor. Çağırmak için çadıra dokun!,%s is resting in the tent. Tap the tent to call it!
+STORY_TITLE,Hikâye: %s,Story: %s
+STORY_1,"Bir varmış, bir yokmuş. {name} adında bir yaratık {where} yaşarmış.","Once upon a time, a creature called {name} lived {where}."
+STORY_2,"Bir sabah {name} çok acıkmış. Bak, gökten bir şey düştü: {food}! Hamm, hepsini yemiş.","One morning {name} was very hungry. Look, something fell from the sky: {food}! Yum, all gone."
+STORY_3_FRIEND,"Sonra arkadaşı {friend} gelmiş. Birlikte zıp zıp zıplamışlar!","Then {name}'s friend {friend} came over. They jumped and jumped together!"
+STORY_3_TOY,"Sonra {name} yuvarlanan bir şey görmüş: {toy}! Peşinden zıp zıp zıplamış.","Then {name} saw something rolling by: {toy}! Off it went, jump, jump, jump."
+STORY_4,"Akşam olunca {name} çok yorulmuş. Kocaman esnemiş… ve mışıl mışıl uyumuş. İyi geceler, {name}!","When evening came, {name} was very tired. A big yawn… and off to sleep. Good night, {name}!"
+STORY_END,Son. Bir hikâye daha?,The end. Another story?
+STORY_AT_meadow,yemyeşil bir çayırda,in a green meadow
+STORY_AT_space,uzayda küçük bir gezegende,on a tiny planet in space
+STORY_AT_ocean,okyanusun derinliklerinde,deep in the ocean
+STORY_AT_dino,dinozorların vadisinde,in the valley of the dinosaurs
+STORY_AT_ice,karlı Buz Diyarı'nda,in snowy Ice Land
+STORY_AT_candy,şekerden bir kasabada,in a town made of candy
+STORY_AT_lava,ateşli bir dağın eteğinde,at the foot of a fiery mountain
+GAME_story,Yaratık Hikâyesi,Creature Story
+PIT_WHO,Kim oynuyor? Hayvanına dokun!,Who's playing? Tap your animal!
+PARENT_PROFILES,Çocuklar,Children
+PARENT_PROFILE_INFO,"Her çocuğun kendi yaratıkları, yıldızları ve raporu olur. Silmek için bir hayvana iki kez dokunun.","Each child gets their own creatures, stars and report. Tap an animal twice to delete it."
+PARENT_PROFILE_DELETE_INFO,"Bu çocuk (%s) ve bütün yaratıkları, kelimeleri, yıldızları ve süslemeleri silinir. Silmek için 🗑 simgesine tekrar dokunun.","This child (%s) and all their creatures, words, stars and decorations are deleted. Tap 🗑 again to delete."
+CARD_PARENTS,Ailesi,Family
+PIT_YUCK,Iyy! Bunu pek sevmedi!,Yuck! Not a favourite!
+PIT_HEALTHY,Sağlıklı! Güç verir!,Healthy! It makes you strong!
+PIT_SWEET,"Mmm, tatlı! Şeker enerjisi!","Mmm, sweet! A sugar rush!"
+PIT_SWEET_AGAIN,Tatlılar çok güzel! Şimdi bir meyve de yiyelim mi?,Sweets are yummy! Shall we have some fruit too?
+PARENT_RENAME,İsim yaz,Type a name
+PARENT_RENAMED,Yeni isim: %s,New name: %s
+PARENT_CREATURE_DELETE_INFO,"%s silinir: çizimi, kelimeleri ve yıldızları da. Silmek için ❓ simgesine tekrar dokunun.","%s will be deleted, with its drawing, words and stars. Tap ❓ again to delete."
+PARENT_CREATURE_DELETED,%s silindi.,%s was deleted.
+STORE_BRUSHES_TITLE,Sihirli Fırça Seti,Magic Brush Set
+STORE_BRUSHES_INFO,"Tüm özel fırçalar: sim, tüy, neon, pul, yıldız, kabarcık, şeker çizgisi, krater, dalga, diken, kutup ışığı, şeker serpintisi, magma ve gelecektekiler. Çocuğun kendi çizimini daha da özel yapar. Tek seferlik satın alma, reklam yok.","Every special brush: glitter, fur, neon, scales, stars, bubbles, candy stripes, craters, waves, spikes, aurora, sprinkles, magma and future ones. Makes your child's own drawings even more special. One-time purchase, no ads."
+PIT_BRUSH_LOCKED,Sihirli bir fırça! Açmak için bir büyüğünü çağır.,A magic brush! Ask a grown-up to unlock it.
+STORE_BRUSHES_SHORT,Fırça Seti,Brush Set
+PIT_STICKER_LOCKED,Bu parça %s dünyasından! Bir büyüğüne göstermek ister misin?,This part comes from %s! Want to show a grown-up?
+STORE_STICKERS,+ %d yeni parça çıkartması,+ %d new part stickers
+OTHER_APPS,Güneş Labs'ın diğer uygulamaları,More apps from Güneş Labs
+APP_FOKURDI,Konuşan kazan Fokurdi ile keşif oyunu (4–9 yaş). Reklamsız ve internetsiz.,"Explore with Fokurdi, the talking cauldron (ages 4–9). No ads, no internet."
+APP_SOON,Yakında,Coming soon
+PARENT_TEST_METRICS,Deneme ölçümleri (yalnızca deneme sürümünde),Test numbers (test builds only)
+PARENT_TEST_NONE,Bu cihazda henüz hiçbir çocuk ilk yaratığını canlandırmadı.,No child has brought a first creature to life on this device yet.
+"PARENT_TEST_FIRST","İlk yaratık: ortanca %s sn sonra canlandı · 60 sn altında: %d / %d çocuk","First creature: alive after %s s (median) · under 60 s: %d of %d"
+"PARENT_TEST_SESSION","İlk oturumda: ortanca %d yaratık · 2 ya da daha çok: %d / %d çocuk","First session: %d creatures (median) · 2 or more: %d of %d"
+APP_OPEN,Mağazada aç,Open in store
+EXPORT_SHARE,Paylaş,Share
+EXPORT_GALLERY,"Galeriye kaydedildi (Yaratiko klasörü). Paylaşmak için bir uygulama seçin.","Saved to the gallery (Yaratiko folder). Pick an app to share it."

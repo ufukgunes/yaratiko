@@ -1,0 +1,53 @@
+{
+	"blob": {
+		"order": 0,
+		"enabled": true,
+		"name_key": "SKEL_BLOB",
+		"parts": ["body"],
+		"face_host": "body",
+		"face_pos": [0.5, 0.4],
+		"move": "hop",
+		"wobble": 0.035
+	},
+	"biped": {
+		"order": 1,
+		"enabled": true,
+		"name_key": "SKEL_BIPED",
+		"parts": ["body", "head", "leg", "arm"],
+		"face_host": "head",
+		"face_pos": [0.5, 0.45],
+		"move": "walk",
+		"wobble": 0.008
+	},
+	"quadruped": {
+		"order": 2,
+		"enabled": true,
+		"name_key": "SKEL_QUAD",
+		"parts": ["body", "head", "leg", "tail"],
+		"face_host": "head",
+		"face_pos": [0.55, 0.45],
+		"move": "walk",
+		"wobble": 0.008
+	},
+	"flyer": {
+		"order": 3,
+		"enabled": true,
+		"name_key": "SKEL_FLYER",
+		"parts": ["body", "head", "wing"],
+		"face_host": "head",
+		"face_pos": [0.5, 0.45],
+		"move": "fly",
+		"wobble": 0.012
+	},
+	"swimmer": {
+		"order": 4,
+		"enabled": true,
+		"habitat": "ocean",
+		"name_key": "SKEL_SWIMMER",
+		"parts": ["body", "fin", "tail"],
+		"face_host": "body",
+		"face_pos": [0.7, 0.42],
+		"move": "swim",
+		"wobble": 0.02
+	}
+}
