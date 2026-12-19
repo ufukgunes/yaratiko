@@ -157,10 +157,11 @@ App Store'da sıra şöyle:
    - ⏳ Senin: hesap genelinde AB trader (DSA) beyanı (Business sayfasındaki kırmızı uyarı).
    - ⏳ Senin: App Review iletişimi için ad, soyad, telefon (yalnız inceleme ekibi görür). Gelince 🔁
      `store_appstore.py --review --first=… --last=… --phone=+90…` (e-posta ve not hazır).
-   - ⏳ iOS derlemesi: `.github/workflows/ios.yml` hazır (Fokurdi'deki iş akışının uyarlaması; GitHub'ın macOS
-     makinesinde Godot → Xcode → bulut imza → TestFlight). Çalışması için Yaratiko'nun özel bir GitHub deposuna
-     itilmesi ve dört gizli değer (`ASC_KEY_P8`, `ASC_KEY_ID`, `ASC_ISSUER_ID`, `APPLE_TEAM_ID`) gerekir; depo henüz
-     hiçbir yere itilmedi (senin onayın). Fokurdi'de bu yol GitHub faturası yüzünden bekliyor. Mac varsa Xcode ile de olur.
+   - 🔶 iOS derlemesi: `.github/workflows/ios.yml` (GitHub'ın macOS makinesinde Godot → Xcode → bulut imza → TestFlight).
+     Herkese açık `ufukgunes/yaratiko` deposunda çalışıyor (açık depoda Mac dakikası ücretsiz, fatura engeli yok); senin
+     onayınla 19.12.2026'da açıldı. Depoya geçmiş değil, tek commit'lik anlık görüntü gider (yazar ufukgunes@msn.com,
+     iş e-postası görünmez): `git commit-tree HEAD^{tree}` → `git push … <sha>:refs/heads/main`. Dört gizli değer girildi
+     (`APPLE_TEAM_ID` = ND5K8R44TW). Derleme: `gh workflow run ios.yml -R ufukgunes/yaratiko`. İş bitince depo gizlenebilir.
 2. ✅ **API anahtarı:** ekip anahtarı (Admin) `%USERPROFILE%\Tools\AuthKey_3KJPUTT9S2.p8`, Issuer ID
    `aa8fb269-ec5b-4aa8-9853-7ee59a736320`. Anahtar çalışıyor (18.12.2026). Bundle ID `com.guneslabs.yaratiko` API ile kaydedildi (18.12.2026).
    - Sonra ben yüklerim 🔁: mağaza metinleri, gizlilik ve destek adresi (`python tools/store_appstore.py --listing
@@ -168,8 +169,7 @@ App Store'da sıra şöyle:
      (`--screenshots`), yaş derecelendirmesi (`--age-rating --kids-band=SIX_TO_EIGHT`), sekiz ürün Aile Paylaşımı açık (`--products --family-sharing`).
 3. ⏳ **Paid Apps sözleşmesi**, banka ve vergi formları. Bunlar olmadan uygulama içi ürün satılamaz.
 4. ⏳ **App Privacy** (web arayüzünde): "Veri toplanmaz" (`docs/konsol_formlari.md` ✅).
-5. ⏳ **iOS derlemesi:** Mac'te Xcode ile, Team ID'yle. Godot'nun iOS dışa aktarımı Xcode projesi üretir, oradan
-   TestFlight'a yüklenir. Mac yoksa yukarıdaki GitHub Actions seçeneği.
+5. 🔶 **iOS derlemesi:** Mac yok; yukarıdaki GitHub Actions yolu (Godot'nun Xcode projesi → TestFlight).
 6. **Görseller:** App Store'un istediği iPhone 6,9" (2868×1320) ve iPad 13" (2752×2064) takımları
    `tests/StoreShots.tscn -- --set=iphone69` / `--set=ipad13` ile üretilir ✅ (önce tur o boyutta çalışır, komutlar
    `docs/magaza_metinleri.md`'de). Ürün inceleme görüntüsü de aynı adımda çıkar.
